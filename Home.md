@@ -2,7 +2,7 @@ Welcome to the xrpc wiki!
 
 # xrpc-spring-boot-starter 使用说明
 provider配置
-`yaml
+```yaml
 xrpc:
   server:
     enable: true
@@ -11,4 +11,4 @@ xrpc:
     nacos:
       namespace: xxx
       serveraddr: 127.0.0.1:8848
-`
+```
