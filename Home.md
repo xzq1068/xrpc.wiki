@@ -2,7 +2,7 @@ Welcome to the xrpc wiki!
 
 # xrpc-spring-boot-starter 使用说明
 provider配置
-`
+`yaml
 xrpc:
   server:
     enable: true
